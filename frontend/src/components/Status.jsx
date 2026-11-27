@@ -1,0 +1,1 @@
+export default function Status({value}){return <span className={`status status-${value?.toLowerCase()}`}>{value?.replaceAll("_"," ")}</span>}

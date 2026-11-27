@@ -1,0 +1,1 @@
+package com.claimscopilot.service; import com.claimscopilot.entity.*; import java.util.List; public interface AIAnalysisProvider { List<AIFinding> analyze(Claim claim,List<ClaimDocument> documents); }

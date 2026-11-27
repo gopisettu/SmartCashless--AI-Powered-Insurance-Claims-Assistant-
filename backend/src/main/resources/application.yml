@@ -1,0 +1,29 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/claimscopilot}
+    username: ${DATABASE_USERNAME:claims}
+    password: ${DATABASE_PASSWORD:claims}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 60MB
+app:
+  jwt:
+    secret: ${JWT_SECRET:local-demo-secret-key-change-this-before-deployment-123456789}
+    expiration-ms: 86400000
+  storage:
+    directory: ${UPLOAD_DIR:./uploads}
+  cors:
+    allowed-origin: ${FRONTEND_ORIGIN:http://localhost:5173}

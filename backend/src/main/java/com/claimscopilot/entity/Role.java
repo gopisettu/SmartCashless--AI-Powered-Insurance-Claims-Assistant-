@@ -1,0 +1,1 @@
+package com.claimscopilot.entity; public enum Role { ADMIN, CLAIMS_PROCESSOR, REVIEWER }

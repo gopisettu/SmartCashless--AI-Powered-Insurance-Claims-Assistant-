@@ -1,0 +1,1 @@
+package com.claimscopilot.repository; import com.claimscopilot.entity.*; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface DocumentRepository extends JpaRepository<ClaimDocument,Long>{List<ClaimDocument> findByClaim_Id(Long id);}

@@ -1,0 +1,1 @@
+INSERT INTO policies(policy_number,holder_name,start_date,end_date,coverage_limit,waiting_period_days) VALUES ('POL-2025-001','Arun Kumar','2025-01-01','2027-12-31',100000,30),('POL-2025-002','Priya Sharma','2025-01-01','2027-12-31',75000,60),('POL-2024-003','Kumar Raj','2024-01-01','2025-12-31',150000,30);

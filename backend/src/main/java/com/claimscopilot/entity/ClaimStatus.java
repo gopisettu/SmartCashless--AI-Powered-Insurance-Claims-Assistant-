@@ -1,0 +1,1 @@
+package com.claimscopilot.entity; public enum ClaimStatus { DRAFT, PENDING_REVIEW, APPROVED, REJECTED, ADDITIONAL_DOCUMENTS_REQUIRED }

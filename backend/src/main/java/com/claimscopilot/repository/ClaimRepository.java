@@ -1,0 +1,1 @@
+package com.claimscopilot.repository; import com.claimscopilot.entity.*; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface ClaimRepository extends JpaRepository<Claim,Long>{Optional<Claim> findByClaimNumber(String n); List<Claim> findAllByOrderByCreatedAtDesc();}

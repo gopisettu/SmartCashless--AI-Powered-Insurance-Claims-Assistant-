@@ -1,0 +1,1 @@
+package com.claimscopilot.repository; import com.claimscopilot.entity.PolicyRule; import org.springframework.data.jpa.repository.JpaRepository; import java.util.Optional; public interface PolicyRepository extends JpaRepository<PolicyRule,Long>{Optional<PolicyRule> findByPolicyNumber(String n);}
